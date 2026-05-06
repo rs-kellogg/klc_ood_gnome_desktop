@@ -4,7 +4,6 @@
 form:
   - cluster
   - bc_num_hours
-  - project_directory
   # Quest Slurm fields (hidden when a KLC node is selected)
   - slurm_partition
   - gres_value
@@ -13,6 +12,7 @@ form:
   - memory_per_node
   - user_email
   - job_name
+  - desktop
   # Hidden fields used by JavaScript to build partition/account dropdowns
   - raw_data
   - raw_group_data
@@ -46,11 +46,6 @@ attributes:
       The maximum number of hours the session will run for. You can always terminate
       your session early, but it will automatically be terminated once the walltime is hit.
     value: 1
-
-  project_directory:
-    label: "Which folder would you like to launch the Copilot CLI from"
-    help: |
-      Which folder would you like to launch the Copilot CLI from.
 
   slurm_partition:
     label: "SLURM Partition"
@@ -106,9 +101,13 @@ attributes:
 
   job_name:
     label: "Job Name"
-    value: "vscode-copilot"
+    value: "GNOME Desktop"
     help: |
       The name of the Slurm job as it will appear in the queue.
+
+  desktop:
+    widget: hidden_field
+    value: "gnome"
 
   raw_data:
     label: "Account associations for use by JavaScript"
