@@ -1,10 +1,10 @@
 ---
 name: KLC GNOME Desktop
 icon: fa://server
-category: Interactive Apps
-subcategory: Servers
+category: Kellogg Linux Cluster
+subcategory: Desktop
 role: batch_connect
 description: |
-  Run [VS Code] through the browser.
+  This app will launch an interactive GNOME Desktop on the [Kellogg Linux Cluster]. You can launch GUI applications once your desktop is ready.
 
-  [VS Code]: https://github.com/Microsoft/vscode
+  [Kellogg Linux Cluster]: https://www.kellogg.northwestern.edu/academics-research/research-support/computing/kellogg-linux-cluster/
